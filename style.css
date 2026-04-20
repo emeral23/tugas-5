@@ -1,0 +1,112 @@
+body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    margin: 0;
+    padding: 60px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #2d3436;
+    min-height: 100vh;
+    /* Background dengan gradasi 4 warna */
+    background: linear-gradient(-45deg, #ee7752, #e73c7e, #23a6d5, #23d5ab);
+    background-size: 400% 400%;
+    /* Animasi biar gradasinya gerak */
+    animation: gradientBG 15s ease infinite;
+}
+
+/* Keyframe untuk animasi background */
+@keyframes gradientBG {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+h2 {
+    font-size: 36px;
+    font-weight: 800;
+    color: #ffffff;
+    text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.2);
+    margin-bottom: 40px;
+}
+
+table {
+    width: 100%;
+    max-width: 950px;
+    border-collapse: separate;
+    border-spacing: 0;
+    /* Efek Glassmorphism yang lebih kuat */
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+thead {
+    background: rgba(30, 41, 59, 0.9);
+    color: #ffffff;
+}
+
+th {
+    padding: 22px;
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+}
+
+td {
+    padding: 20px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+    text-align: center;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+tr:hover td {
+    background-color: rgba(255, 255, 255, 0.5);
+    color: #2563eb;
+    cursor: default;
+}
+
+figure {
+    margin-top: 60px;
+    padding: 15px;
+    background: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(10px);
+    border-radius: 30px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+    transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+figure:hover {
+    transform: scale(1.05);
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.3);
+}
+
+img {
+    border-radius: 20px;
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+figcaption {
+    padding: 20px 10px;
+    font-size: 16px;
+    color: #1e293b;
+    font-weight: 600;
+    text-align: center;
+}
