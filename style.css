@@ -7,14 +7,11 @@ body {
     align-items: center;
     color: #2d3436;
     min-height: 100vh;
-    /* Background dengan gradasi 4 warna */
     background: linear-gradient(-45deg, #ee7752, #e73c7e, #23a6d5, #23d5ab);
     background-size: 400% 400%;
-    /* Animasi biar gradasinya gerak */
     animation: gradientBG 15s ease infinite;
 }
 
-/* Keyframe untuk animasi background */
 @keyframes gradientBG {
     0% {
         background-position: 0% 50%;
@@ -40,7 +37,6 @@ table {
     max-width: 950px;
     border-collapse: separate;
     border-spacing: 0;
-    /* Efek Glassmorphism yang lebih kuat */
     background: rgba(255, 255, 255, 0.85);
     backdrop-filter: blur(15px);
     -webkit-backdrop-filter: blur(15px);
